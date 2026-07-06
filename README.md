@@ -23,4 +23,6 @@ Código fuente: [Korelabs88/Echo](https://github.com/Korelabs88/Echo)
 - Compresión ZIP / 7z y cifrado con contraseña
 - Versionado, integridad y restauración por fecha
 - Sync bidireccional y perfiles reutilizables
+- Historial de respaldos con detalle, errores y log
+- Resumen al finalizar cada respaldo
 - 100 % offline — sin cuentas ni nube
